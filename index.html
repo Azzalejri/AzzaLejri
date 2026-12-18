@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALBT Consulting SL | Business Consulting &amp; Legal Services</title>
+  <meta
+    name="description"
+    content="ALBT Consulting SL — Business Consulting & Legal Services led by Azza Lejri across Finance & Investment, HR & Recruitment, Immigration, Corporate Relocation, Business Consulting, and Legal Services."
+  />
+
+  <!-- Google Fonts: Playfair Display, DM Sans & Cairo (for Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Playfair+Display:ital,wght@0,400..800;1,400..800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: "#10100f",
+            charcoalElev: "#181715",
+            charcoalCard: "#1d1c1a",
+            gold: "#c6a36a",
+            goldHover: "#d6b57e",
+            cream: "#f3ead9",
+            sand: "#b9b1a5"
+          },
+          fontFamily: {
+            editorial: ['"Playfair Display"', '"Cairo"', "Georgia", "serif"],
+            sans: ['"DM Sans"', '"Cairo"', "system-ui", "-apple-system", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-charcoal: #10100f;
+      --bg-elevated: #181715;
+      --bg-card: #1d1c1a;
+      --accent-gold: #c6a36a;
+      --accent-gold-hover: #d6b57e;
+      --text-cream: #f3ead9;
+      --text-sand: #b9b1a5;
+    }
+
+    html,
+    body {
+      background-color: var(--bg-charcoal);
+      color: var(--text-cream);
+      font-family: "DM Sans", "Cairo", system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    .font-editorial {
+      font-family: "Playfair Display", "Cairo", Georgia, serif;
+    }
+
+    html[dir="rtl"] body {
+      font-family: "Cairo", "DM Sans", sans-serif;
+    }
+
+    html[dir="rtl"] h1,
+    html[dir="rtl"] h2,
+    html[dir="rtl"] h3,
+    html[dir="rtl"] .font-editorial {
+      font-family: "Cairo", "Playfair Display", serif;
+      letter-spacing: 0 !important;
+    }
+
+    .portrait-cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 16%;
+      display: block;
+    }
+
+    .editorial-card {
+      background-color: var(--bg-card);
+      border: 1px solid rgba(198, 163, 106, 0.25);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .editorial-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(198, 163, 106, 0.65);
+      box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.85);
+    }
+
+    .gold-rule {
+      background: linear-gradient(90deg, rgba(198, 163, 106, 0.7), rgba(198, 163, 106, 0.1));
+    }
+
+    .lang-btn.active {
+      background-color: #c6a36a;
+      color: #10100f;
+      border-color: #c6a36a;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="bg-[#10100f] text-[#f3ead9] antialiased selection:bg-[#c6a36a] selection:text-[#10100f]">
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-[#10100f]/95 backdrop-blur-md border-b border-[#c6a36a]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex flex-col group focus:outline-none">
+        <span class="font-editorial text-lg sm:text-2xl tracking-[0.12em] uppercase text-[#f3ead9] group-hover:text-[#c6a36a] transition-colors">
+          ALBT CONSULTING SL
+        </span>
+        <span data-i18n="brandTagline" class="text-[10px] tracking-[0.22em] uppercase text-[#c6a36a] font-medium">
+          Business Consulting &middot; Legal Services
+        </span>
+      </a>
+
+      <!-- Desktop Navigation & 3-Language Switcher -->
+      <div class="hidden lg:flex items-center gap-6">
+        <nav aria-label="Primary Navigation" class="flex items-center gap-6">
+          <a href="#about" data-i18n="navAbout" class="text-sm tracking-[0.12em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors py-2">
+            About
+          </a>
+          <a href="#expertise" data-i18n="navExpertise" class="text-sm tracking-[0.12em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors py-2">
+            Expertise
+          </a>
+          <a href="#gallery" data-i18n="navGallery" class="text-sm tracking-[0.12em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors py-2">
+            Gallery
+          </a>
+          <a href="#contact" data-i18n="navContact" class="text-sm tracking-[0.12em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors py-2">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Language Switcher: English / Español / العربية -->
+        <div role="group" aria-label="Choose language" class="flex items-center rounded-sm border border-[#c6a36a]/35 bg-[#181715] p-0.5">
+          <button
+            type="button"
+            data-lang="en"
+            class="lang-btn active inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm text-xs text-[#b9b1a5] hover:text-[#f3ead9] transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+              <rect width="24" height="18" fill="#012169" />
+              <path d="M0 0 L24 18 M24 0 L0 18" stroke="#ffffff" stroke-width="3.2" />
+              <path d="M0 0 L24 18 M24 0 L0 18" stroke="#c8102e" stroke-width="1.6" />
+              <path d="M12 0 V18 M0 9 H24" stroke="#ffffff" stroke-width="5.2" />
+              <path d="M12 0 V18 M0 9 H24" stroke="#c8102e" stroke-width="3" />
+            </svg>
+            <span>English</span>
+          </button>
+          <button
+            type="button"
+            data-lang="es"
+            class="lang-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm text-xs text-[#b9b1a5] hover:text-[#f3ead9] transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+              <rect width="24" height="4.5" y="0" fill="#aa151b" />
+              <rect width="24" height="9" y="4.5" fill="#f1bf00" />
+              <rect width="24" height="4.5" y="13.5" fill="#aa151b" />
+              <circle cx="7.5" cy="9" r="2.2" fill="#aa151b" />
+            </svg>
+            <span>Español</span>
+          </button>
+          <button
+            type="button"
+            data-lang="ar"
+            class="lang-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm text-xs text-[#b9b1a5] hover:text-[#f3ead9] transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+              <rect width="24" height="18" fill="#e70013" />
+              <circle cx="12" cy="9" r="5.2" fill="#ffffff" />
+              <circle cx="12.9" cy="9" r="3.9" fill="#e70013" />
+              <path d="M11.4 9 L14.4 8 L12.6 10.4 L12.6 7.6 L14.4 10 Z" fill="#e70013" />
+            </svg>
+            <span>العربية</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="lg:hidden p-3 rounded-sm border border-[#c6a36a]/35 text-[#f3ead9] hover:border-[#c6a36a] hover:text-[#c6a36a] transition-colors"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-[#181715] border-t border-[#c6a36a]/20">
+      <nav aria-label="Mobile Navigation" class="px-4 py-5 flex flex-col gap-2">
+        <a href="#about" data-i18n="navAbout" class="mobile-nav-link px-4 py-3 rounded-sm text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:bg-[#10100f] hover:text-[#c6a36a] transition-colors">
+          About
+        </a>
+        <a href="#expertise" data-i18n="navExpertise" class="mobile-nav-link px-4 py-3 rounded-sm text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:bg-[#10100f] hover:text-[#c6a36a] transition-colors">
+          Expertise
+        </a>
+        <a href="#gallery" data-i18n="navGallery" class="mobile-nav-link px-4 py-3 rounded-sm text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:bg-[#10100f] hover:text-[#c6a36a] transition-colors">
+          Gallery
+        </a>
+        <a href="#contact" data-i18n="navContact" class="mobile-nav-link px-4 py-3 rounded-sm text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:bg-[#10100f] hover:text-[#c6a36a] transition-colors">
+          Contact
+        </a>
+
+        <!-- Mobile Language Switcher -->
+        <div class="pt-3 mt-2 border-t border-[#c6a36a]/20">
+          <p data-i18n="chooseLang" class="px-1 text-xs uppercase tracking-[0.14em] text-[#b9b1a5] mb-2">
+            Choose language
+          </p>
+          <div class="grid grid-cols-3 gap-2">
+            <button
+              type="button"
+              data-lang="en"
+              class="lang-btn active inline-flex items-center justify-center gap-1.5 py-2.5 rounded-sm border border-[#c6a36a]/35 text-xs text-center text-[#b9b1a5] transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+                <rect width="24" height="18" fill="#012169" />
+                <path d="M0 0 L24 18 M24 0 L0 18" stroke="#ffffff" stroke-width="3.2" />
+                <path d="M0 0 L24 18 M24 0 L0 18" stroke="#c8102e" stroke-width="1.6" />
+                <path d="M12 0 V18 M0 9 H24" stroke="#ffffff" stroke-width="5.2" />
+                <path d="M12 0 V18 M0 9 H24" stroke="#c8102e" stroke-width="3" />
+              </svg>
+              <span>English</span>
+            </button>
+            <button
+              type="button"
+              data-lang="es"
+              class="lang-btn inline-flex items-center justify-center gap-1.5 py-2.5 rounded-sm border border-[#c6a36a]/35 text-xs text-center text-[#b9b1a5] transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+                <rect width="24" height="4.5" y="0" fill="#aa151b" />
+                <rect width="24" height="9" y="4.5" fill="#f1bf00" />
+                <rect width="24" height="4.5" y="13.5" fill="#aa151b" />
+                <circle cx="7.5" cy="9" r="2.2" fill="#aa151b" />
+              </svg>
+              <span>Español</span>
+            </button>
+            <button
+              type="button"
+              data-lang="ar"
+              class="lang-btn inline-flex items-center justify-center gap-1.5 py-2.5 rounded-sm border border-[#c6a36a]/35 text-xs text-center text-[#b9b1a5] transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-3 rounded-[2px] shrink-0 border border-white/15" viewBox="0 0 24 18" aria-hidden="true">
+                <rect width="24" height="18" fill="#e70013" />
+                <circle cx="12" cy="9" r="5.2" fill="#ffffff" />
+                <circle cx="12.9" cy="9" r="3.9" fill="#e70013" />
+                <path d="M11.4 9 L14.4 8 L12.6 10.4 L12.6 7.6 L14.4 10 Z" fill="#e70013" />
+              </svg>
+              <span>العربية</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="relative overflow-hidden bg-[#10100f] border-b border-[#c6a36a]/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-3">
+              <span class="h-[1px] w-10 bg-[#c6a36a]"></span>
+              <span data-i18n="heroBadge" class="text-xs tracking-[0.22em] uppercase text-[#c6a36a] font-medium">
+                Business Consulting &middot; Legal Services
+              </span>
+            </div>
+
+            <h1 data-i18n="heroTitle" class="font-editorial text-4xl sm:text-5xl lg:text-6xl leading-[1.14] tracking-tight text-[#f3ead9] font-normal">
+              Clarity for your next move.
+            </h1>
+
+            <p data-i18n="heroSubtitle" class="text-base sm:text-lg leading-relaxed text-[#b9b1a5] max-w-2xl font-light">
+              I'm Azza Lejri, a business consultant and law firm owner focused on finance, investment, HR recruitment, immigration and corporate relocation.
+            </p>
+
+            <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a
+                href="#contact"
+                data-i18n="heroPrimaryCta"
+                class="px-7 py-3.5 rounded-sm bg-[#c6a36a] text-[#10100f] text-xs sm:text-sm font-semibold tracking-[0.14em] uppercase hover:bg-[#d6b57e] transition-colors text-center"
+              >
+                Get in touch
+              </a>
+              <a
+                href="#expertise"
+                data-i18n="heroSecondaryCta"
+                class="px-7 py-3.5 rounded-sm border border-[#c6a36a]/45 text-[#f3ead9] text-xs sm:text-sm tracking-[0.14em] uppercase hover:border-[#c6a36a] hover:text-[#c6a36a] transition-colors text-center"
+              >
+                Explore expertise
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Portrait (Clean Photo Without Text Overlay) -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <div class="hidden sm:block absolute -inset-3 border border-[#c6a36a]/30 rounded-sm pointer-events-none"></div>
+              <div class="relative aspect-[4/5] w-full rounded-sm overflow-hidden bg-[#181715] border border-[#c6a36a]/40 shadow-2xl">
+                <img
+                  src="portrait-color.jpg"
+                  alt="Azza Lejri — ALBT Consulting SL"
+                  class="portrait-cover"
+                  data-fallback-type="hero"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT AZZA SECTION ==================== -->
+    <section id="about" class="py-20 sm:py-28 bg-[#181715] border-b border-[#c6a36a]/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 gap-10 items-center">
+          <div class="lg:col-span-12 space-y-6 max-w-4xl">
+            <div>
+              <span data-i18n="aboutEyebrow" class="text-xs tracking-[0.22em] uppercase text-[#c6a36a] block mb-2">
+                About Azza
+              </span>
+              <h2 data-i18n="aboutTitle" class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] leading-tight text-[#f3ead9] font-normal">
+                Strategic insight. Personal commitment.
+              </h2>
+            </div>
+
+            <div class="h-[1px] w-24 gold-rule"></div>
+
+            <p data-i18n="aboutBody" class="text-base sm:text-lg leading-relaxed text-[#f3ead9]/90 font-light">
+              I support individuals and organizations as they navigate business opportunities, investment decisions, talent needs and international transitions. My approach is built on clear communication, thoughtful strategy and practical solutions shaped around each client's objectives.
+            </p>
+
+            <blockquote class="p-6 rounded-sm bg-[#1d1c1a] border-s-2 border-[#c6a36a]">
+              <p data-i18n="aboutQuote" class="font-editorial italic text-lg sm:text-xl text-[#c6a36a] leading-relaxed">
+                “Helping people and businesses move forward with clarity and confidence.”
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== AREAS OF FOCUS / EXPERTISE SECTION ==================== -->
+    <section id="expertise" class="py-20 sm:py-28 bg-[#10100f] border-b border-[#c6a36a]/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#c6a36a]/20">
+          <div class="max-w-2xl">
+            <span data-i18n="expertiseEyebrow" class="text-xs tracking-[0.22em] uppercase text-[#c6a36a] block mb-2">
+              Areas of focus
+            </span>
+            <h2 data-i18n="expertiseTitle" class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] text-[#f3ead9] font-normal">
+              Services &amp; expertise
+            </h2>
+          </div>
+          <p data-i18n="expertiseSubtitle" class="text-sm sm:text-base text-[#b9b1a5] max-w-md leading-relaxed">
+            Integrated support across business, people and international mobility.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+          <!-- 01 / FINANCE -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s1Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                01 / FINANCE
+              </span>
+              <h3 data-i18n="s1Title" class="font-editorial text-2xl text-[#f3ead9]">
+                Finance &amp; Investment
+              </h3>
+              <p data-i18n="s1Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Business-focused guidance around financial planning, investment opportunities and strategic growth.
+              </p>
+            </div>
+          </article>
+
+          <!-- 02 / PEOPLE -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s2Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                02 / PEOPLE
+              </span>
+              <h3 data-i18n="s2Title" class="font-editorial text-2xl text-[#f3ead9]">
+                HR &amp; Recruitment
+              </h3>
+              <p data-i18n="s2Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Recruitment and talent support to help organizations identify and connect with the right people.
+              </p>
+            </div>
+          </article>
+
+          <!-- 03 / MOBILITY -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s3Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                03 / MOBILITY
+              </span>
+              <h3 data-i18n="s3Title" class="font-editorial text-2xl text-[#f3ead9]">
+                Immigration
+              </h3>
+              <p data-i18n="s3Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Guidance and support for navigating immigration processes and related requirements.
+              </p>
+            </div>
+          </article>
+
+          <!-- 04 / GLOBAL BUSINESS -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s4Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                04 / GLOBAL BUSINESS
+              </span>
+              <h3 data-i18n="s4Title" class="font-editorial text-2xl text-[#f3ead9]">
+                Corporate Relocation
+              </h3>
+              <p data-i18n="s4Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Support for businesses managing international moves, transitions and relocation needs.
+              </p>
+            </div>
+          </article>
+
+          <!-- 05 / STRATEGY -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s5Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                05 / STRATEGY
+              </span>
+              <h3 data-i18n="s5Title" class="font-editorial text-2xl text-[#f3ead9]">
+                Business Consulting
+              </h3>
+              <p data-i18n="s5Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Strategic thinking and practical advice to help businesses assess challenges and plan next steps.
+              </p>
+            </div>
+          </article>
+
+          <!-- 06 / LEGAL -->
+          <article class="editorial-card p-7 rounded-sm flex flex-col justify-between">
+            <div>
+              <span data-i18n="s6Tag" class="text-xs tracking-[0.18em] uppercase text-[#c6a36a] font-medium block mb-3">
+                06 / LEGAL
+              </span>
+              <h3 data-i18n="s6Title" class="font-editorial text-2xl text-[#f3ead9]">
+                Legal Services
+              </h3>
+              <p data-i18n="s6Desc" class="mt-3 text-sm sm:text-base leading-relaxed text-[#b9b1a5]">
+                Professional legal services through the law firm, tailored to the matter and applicable jurisdiction.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY / TSAWER SECTION (PHOTOS TOGETHER, NO ROLES) ==================== -->
+    <!-- ==================== CONTACT & REQUEST MEETING SECTION ==================== -->
+    <section id="contact" class="py-20 sm:py-28 bg-[#10100f]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <!-- Left Direct Channels -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span data-i18n="contactEyebrow" class="text-xs tracking-[0.22em] uppercase text-[#c6a36a] block mb-2">
+                Let's connect
+              </span>
+              <h2 data-i18n="contactTitle" class="font-editorial text-3xl sm:text-4xl text-[#f3ead9] font-normal">
+                Start a conversation.
+              </h2>
+            </div>
+
+            <p data-i18n="contactSubtitle" class="text-base leading-relaxed text-[#b9b1a5]">
+              For business enquiries, collaboration or more information, contact Azza directly on WhatsApp or Instagram, or request a meeting below.
+            </p>
+
+            <!-- Direct Action Buttons: WhatsApp, Instagram & LinkedIn -->
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-3 pt-1">
+              <a
+                href="https://wa.me/34614030549"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-sm bg-[#c6a36a] text-[#10100f] text-xs sm:text-sm font-semibold tracking-[0.14em] uppercase hover:bg-[#d6b57e] transition-colors"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.48-8.4zm-8.47 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.1 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z" />
+                </svg>
+                <span>WhatsApp &middot; +34 614 030 549</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/hearttalkkm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm border border-[#c6a36a]/50 text-xs sm:text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:border-[#c6a36a] hover:text-[#c6a36a] transition-colors"
+              >
+                <span>Instagram &#8599;</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/alb-tech-consulting/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm border border-[#c6a36a]/50 text-xs sm:text-sm tracking-[0.14em] uppercase text-[#f3ead9] hover:border-[#c6a36a] hover:text-[#c6a36a] transition-colors"
+              >
+                <span>LinkedIn &#8599;</span>
+              </a>
+            </div>
+
+            <div class="p-4 rounded-sm bg-[#1d1c1a] border border-[#c6a36a]/25">
+              <p data-i18n="directEmailLabel" class="text-xs tracking-[0.16em] uppercase text-[#c6a36a]">
+                Direct Email
+              </p>
+              <a
+                href="mailto:azzalejri@yahoo.fr?subject=Meeting%20Request%20%E2%80%94%20ALBT%20Consulting%20SL"
+                class="text-sm sm:text-base text-[#f3ead9] hover:text-[#c6a36a] transition-colors mt-1 inline-block"
+              >
+                azzalejri@yahoo.fr
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Meeting Request Form -->
+          <div class="lg:col-span-7">
+            <form
+              id="contact-form"
+              novalidate
+              class="rounded-sm bg-[#1d1c1a] border border-[#c6a36a]/30 p-6 sm:p-9 space-y-5 shadow-xl"
+            >
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#c6a36a]/20">
+                <h3 data-i18n="formTitle" class="font-editorial text-2xl text-[#f3ead9]">
+                  Request a Meeting
+                </h3>
+                <span class="text-xs tracking-[0.12em] uppercase text-[#c6a36a]">
+                  azzalejri@yahoo.fr
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="full-name" class="block text-xs tracking-[0.14em] uppercase text-[#b9b1a5] mb-2">
+                    <span data-i18n="labelName">Full Name</span> <span class="text-[#c6a36a]">*</span>
+                  </label>
+                  <input
+                    id="full-name"
+                    name="fullName"
+                    type="text"
+                    required
+                    class="w-full px-4 py-3 rounded-sm bg-[#10100f] border border-[#c6a36a]/30 text-[#f3ead9] placeholder:text-[#b9b1a5]/50 focus:outline-none focus:border-[#c6a36a] transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="email-address" class="block text-xs tracking-[0.14em] uppercase text-[#b9b1a5] mb-2">
+                    <span data-i18n="labelEmail">Email</span> <span class="text-[#c6a36a]">*</span>
+                  </label>
+                  <input
+                    id="email-address"
+                    name="email"
+                    type="email"
+                    required
+                    class="w-full px-4 py-3 rounded-sm bg-[#10100f] border border-[#c6a36a]/30 text-[#f3ead9] placeholder:text-[#b9b1a5]/50 focus:outline-none focus:border-[#c6a36a] transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="focus-area" data-i18n="labelFocus" class="block text-xs tracking-[0.14em] uppercase text-[#b9b1a5] mb-2">
+                  Area of Focus
+                </label>
+                <select
+                  id="focus-area"
+                  name="focusArea"
+                  class="w-full px-4 py-3 rounded-sm bg-[#10100f] border border-[#c6a36a]/30 text-[#f3ead9] focus:outline-none focus:border-[#c6a36a] transition-colors"
+                >
+                  <option value="Finance & Investment" data-i18n="s1Title">Finance &amp; Investment</option>
+                  <option value="HR & Recruitment" data-i18n="s2Title">HR &amp; Recruitment</option>
+                  <option value="Immigration" data-i18n="s3Title">Immigration</option>
+                  <option value="Corporate Relocation" data-i18n="s4Title">Corporate Relocation</option>
+                  <option value="Business Consulting" data-i18n="s5Title">Business Consulting</option>
+                  <option value="Legal Services" data-i18n="s6Title">Legal Services</option>
+                </select>
+              </div>
+
+              <!-- Visible January 2027 appointment calendar -->
+              <section id="reservation-calendar" aria-label="Appointment reservation calendar" class="p-5 sm:p-6 rounded-sm border border-[#c6a36a]/60 bg-[#10100f] shadow-lg space-y-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p data-i18n="reservationTitle" class="font-editorial text-2xl text-[#f3ead9]">Reserve your appointment</p>
+                    <p data-i18n="reservationSubtitle" class="text-sm text-[#b9b1a5] mt-1">Choose one of the available dates.</p>
+                  </div>
+                  <span class="text-[#c6a36a] text-2xl" aria-hidden="true">▦</span>
+                </div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="rounded-sm border border-[#c6a36a]/25 bg-[#181715] p-4">
+  <div class="text-center font-editorial text-lg text-[#c6a36a] mb-3">December 2026</div>
+  <div class="grid grid-cols-7 gap-1 text-center text-[10px] sm:text-xs tracking-wider uppercase text-[#b9b1a5] mb-2">
+    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+  </div>
+  <div class="grid grid-cols-7 gap-1 text-center">
+    <span class="p-2"></span>
+    <span class="p-2 text-[#b9b1a5]/60">1</span>
+    <span class="p-2 text-[#b9b1a5]/60">2</span>
+    <span class="p-2 text-[#b9b1a5]/60">3</span>
+    <span class="p-2 text-[#b9b1a5]/60">4</span>
+    <span class="p-2 text-[#b9b1a5]/60">5</span>
+    <span class="p-2 text-[#b9b1a5]/60">6</span>
+    <span class="p-2 text-[#b9b1a5]/60">7</span>
+    <span class="p-2 text-[#b9b1a5]/60">8</span>
+    <span class="p-2 text-[#b9b1a5]/60">9</span>
+    <span class="p-2 text-[#b9b1a5]/60">10</span>
+    <span class="p-2 text-[#b9b1a5]/60">11</span>
+    <span class="p-2 text-[#b9b1a5]/60">12</span>
+    <span class="p-2 text-[#b9b1a5]/60">13</span>
+    <span class="p-2 text-[#b9b1a5]/60">14</span>
+    <span class="p-2 text-[#b9b1a5]/60">15</span>
+    <span class="p-2 text-[#b9b1a5]/60">16</span>
+    <span class="p-2 text-[#b9b1a5]/60">17</span>
+    <span class="p-2 text-[#b9b1a5]/60">18</span>
+    <span class="p-2 text-[#b9b1a5]/60">19</span>
+    <span class="p-2 text-[#b9b1a5]/60">20</span>
+    <span class="p-2 text-[#b9b1a5]/60">21</span>
+    <span class="p-2 text-[#b9b1a5]/60">22</span>
+    <span class="p-2 text-[#b9b1a5]/60">23</span>
+    <span class="p-2 text-[#b9b1a5]/60">24</span>
+    <span class="p-2 text-[#b9b1a5]/60">25</span>
+    <span class="p-2 text-[#b9b1a5]/60">26</span>
+    <span class="p-2 text-[#b9b1a5]/60">27</span>
+    <button type="button" data-reservation-date="28 December 2026" aria-label="Select 28 December 2026" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">28</button>
+    <span class="p-2 text-[#b9b1a5]/60">29</span>
+    <span class="p-2 text-[#b9b1a5]/60">30</span>
+    <span class="p-2 text-[#b9b1a5]/60">31</span>
+    <span class="p-2"></span>
+    <span class="p-2"></span>
+    <span class="p-2"></span>
+  </div>
+</div>
+<div class="rounded-sm border border-[#c6a36a]/25 bg-[#181715] p-4">
+  <div class="text-center font-editorial text-lg text-[#c6a36a] mb-3">January 2027</div>
+  <div class="grid grid-cols-7 gap-1 text-center text-[10px] sm:text-xs tracking-wider uppercase text-[#b9b1a5] mb-2">
+    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+  </div>
+  <div class="grid grid-cols-7 gap-1 text-center">
+    <span class="p-2"></span>
+    <span class="p-2"></span>
+    <span class="p-2"></span>
+    <span class="p-2"></span>
+    <span class="p-2 text-[#b9b1a5]/60">1</span>
+    <span class="p-2 text-[#b9b1a5]/60">2</span>
+    <span class="p-2 text-[#b9b1a5]/60">3</span>
+    <button type="button" data-reservation-date="4 January 2027" aria-label="Select 4 January 2027" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">4</button>
+    <span class="p-2 text-[#b9b1a5]/60">5</span>
+    <span class="p-2 text-[#b9b1a5]/60">6</span>
+    <span class="p-2 text-[#b9b1a5]/60">7</span>
+    <span class="p-2 text-[#b9b1a5]/60">8</span>
+    <span class="p-2 text-[#b9b1a5]/60">9</span>
+    <span class="p-2 text-[#b9b1a5]/60">10</span>
+    <span class="p-2 text-[#b9b1a5]/60">11</span>
+    <span class="p-2 text-[#b9b1a5]/60">12</span>
+    <span class="p-2 text-[#b9b1a5]/60">13</span>
+    <span class="p-2 text-[#b9b1a5]/60">14</span>
+    <span class="p-2 text-[#b9b1a5]/60">15</span>
+    <span class="p-2 text-[#b9b1a5]/60">16</span>
+    <span class="p-2 text-[#b9b1a5]/60">17</span>
+    <span class="p-2 text-[#b9b1a5]/60">18</span>
+    <span class="p-2 text-[#b9b1a5]/60">19</span>
+    <span class="p-2 text-[#b9b1a5]/60">20</span>
+    <span class="p-2 text-[#b9b1a5]/60">21</span>
+    <span class="p-2 text-[#b9b1a5]/60">22</span>
+    <span class="p-2 text-[#b9b1a5]/60">23</span>
+    <span class="p-2 text-[#b9b1a5]/60">24</span>
+    <span class="p-2 text-[#b9b1a5]/60">25</span>
+    <span class="p-2 text-[#b9b1a5]/60">26</span>
+    <span class="p-2 text-[#b9b1a5]/60">27</span>
+    <span class="p-2 text-[#b9b1a5]/60">28</span>
+    <span class="p-2 text-[#b9b1a5]/60">29</span>
+    <span class="p-2 text-[#b9b1a5]/60">30</span>
+    <span class="p-2 text-[#b9b1a5]/60">31</span>
+  </div>
+</div>
+                </div>
+                <input type="hidden" id="appointment-date" name="appointmentDate" required value="">
+                <p class="text-sm text-[#b9b1a5]" aria-live="polite"><span data-i18n="reservationDateLabel">Appointment date</span>: <strong id="selected-appointment-date" class="text-[#c6a36a]">Please select 28 December or 4 January</strong></p>
+                <p class="text-xs text-[#b9b1a5]/80">Only 28 December 2026 and 4 January 2027 are available.</p>
+              </section>
+
+    <section id="gallery" class="py-20 sm:py-28 bg-[#181715] border-b border-[#c6a36a]/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="pb-8 border-b border-[#c6a36a]/20">
+          <h2 data-i18n="galleryTitle" class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] text-[#f3ead9] font-normal">
+            Gallery
+          </h2>
+        </div>
+
+        <div class="mt-6 max-w-3xl mx-auto">
+          <div class="relative overflow-hidden rounded-sm border border-[#c6a36a]/35 bg-[#10100f] shadow-2xl">
+            <div id="gallery-slides" class="relative aspect-[4/5] sm:aspect-[5/4]">
+              <button type="button" data-gallery-open data-src="gallery-bw-1.jpg" aria-label="View gallery photo 1" class="gallery-slide absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-1.jpg" alt="ALBT Consulting SL gallery photo 1" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-2.webp" aria-label="View gallery photo 2" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-2.webp" alt="ALBT Consulting SL gallery photo 2" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-3.jpg" aria-label="View gallery photo 3" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-3.jpg" alt="ALBT Consulting SL gallery photo 3" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-4.jpg" aria-label="View gallery photo 4" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-4.jpg" alt="ALBT Consulting SL gallery photo 4" class="w-full h-full object-contain" />
+              </button>
+            </div>
+            <button type="button" id="gallery-prev" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10094;</button>
+            <button type="button" id="gallery-next" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10095;</button>
+          </div>
+          <div class="mt-5 flex items-center justify-center gap-3" aria-label="Choose gallery photo">
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#c6a36a]" aria-label="Go to photo 1"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 2"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 3"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+              <div>
+                <label for="message" class="block text-xs tracking-[0.14em] uppercase text-[#b9b1a5] mb-2">
+                  <span data-i18n="labelMessage">Message</span> <span class="text-[#c6a36a]">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  class="w-full px-4 py-3 rounded-sm bg-[#10100f] border border-[#c6a36a]/30 text-[#f3ead9] placeholder:text-[#b9b1a5]/50 focus:outline-none focus:border-[#c6a36a] transition-colors resize-y"
+                ></textarea>
+              </div>
+
+              <!-- Inline Status & Prepared Meeting Request Box -->
+              <div
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                class="hidden p-4 rounded-sm text-sm border space-y-3"
+              >
+                <p id="form-status-text" class="leading-relaxed"></p>
+                <div id="meeting-actions" class="hidden flex flex-wrap items-center gap-3 pt-1">
+                  <a
+                    id="mailto-launch-link"
+                    href="mailto:azzalejri@yahoo.fr"
+                    data-i18n="btnSendEmail"
+                    class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-[#c6a36a] text-[#10100f] text-xs font-semibold tracking-[0.12em] uppercase hover:bg-[#d6b57e] transition-colors"
+                  >
+                    Send to azzalejri@yahoo.fr
+                  </a>
+                  <button
+                    id="copy-summary-btn"
+                    type="button"
+                    data-i18n="btnCopySummary"
+                    class="inline-flex items-center justify-center px-4 py-2 rounded-sm border border-[#c6a36a]/55 text-[#f3ead9] text-xs tracking-[0.12em] uppercase hover:border-[#c6a36a] hover:text-[#c6a36a] transition-colors cursor-pointer"
+                  >
+                    Copy Summary
+                  </button>
+                  <span id="copy-feedback" class="text-xs text-[#c6a36a] hidden"></span>
+                </div>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <p class="text-xs text-[#b9b1a5]">
+                  <span data-i18n="formRoutingNote">Meeting requests go directly to</span>
+                  <span class="text-[#f3ead9]">azzalejri@yahoo.fr</span>
+                </p>
+                <button
+                  type="submit"
+                  data-i18n="btnSubmit"
+                  class="px-7 py-3.5 rounded-sm bg-[#c6a36a] text-[#10100f] text-xs sm:text-sm font-semibold tracking-[0.14em] uppercase hover:bg-[#d6b57e] transition-colors cursor-pointer"
+                >
+                  Request a Meeting
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div
+    id="gallery-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo preview"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-[#10100f]/92 backdrop-blur-sm p-4 sm:p-6"
+  >
+    <div class="relative w-full max-w-2xl rounded-sm bg-[#1d1c1a] border border-[#c6a36a]/45 overflow-hidden shadow-2xl">
+      <button
+        id="gallery-modal-close"
+        type="button"
+        aria-label="Close photo preview"
+        class="absolute top-3 right-3 z-10 p-2.5 rounded-sm bg-[#10100f]/80 border border-[#c6a36a]/45 text-[#f3ead9] hover:text-[#c6a36a] hover:border-[#c6a36a] transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div id="gallery-modal-media" class="aspect-[4/5] max-h-[82vh] w-full bg-[#181715] overflow-hidden"></div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#181715] border-t border-[#c6a36a]/25 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-[#c6a36a]/15">
+        <div>
+          <p class="font-editorial text-xl tracking-[0.12em] uppercase text-[#f3ead9]">
+            ALBT CONSULTING SL
+          </p>
+          <p data-i18n="brandTagline" class="text-xs tracking-[0.16em] uppercase text-[#c6a36a] mt-1">
+            Business Consulting &middot; Legal Services
+          </p>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-6">
+          <a href="#about" data-i18n="navAbout" class="text-xs tracking-[0.14em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors">
+            About
+          </a>
+          <a href="#expertise" data-i18n="navExpertise" class="text-xs tracking-[0.14em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors">
+            Expertise
+          </a>
+          <a href="#gallery" data-i18n="navGallery" class="text-xs tracking-[0.14em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors">
+            Gallery
+          </a>
+          <a href="#contact" data-i18n="navContact" class="text-xs tracking-[0.14em] uppercase text-[#b9b1a5] hover:text-[#c6a36a] transition-colors">
+            Contact
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#b9b1a5]">
+        <p data-i18n="footerRights">&copy; 2026 ALBT Consulting SL. All rights reserved.</p>
+        <p data-i18n="brandTagline" class="text-[#b9b1a5]/80">Business Consulting &middot; Legal Services</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== TRILINGUAL TRANSLATIONS, FALLBACKS & INTERACTIVITY ==================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      const RECIPIENT_EMAIL = "azzalejri@yahoo.fr";
+
+      const TRANSLATIONS = {
+        en: {
+          dir: "ltr",
+          brandTagline: "Business Consulting · Legal Services",
+          navAbout: "About",
+          navExpertise: "Expertise",
+          navGallery: "Gallery",
+          navContact: "Contact",
+          chooseLang: "Choose language",
+          heroBadge: "Business Consulting · Legal Services",
+          heroTitle: "Clarity for your next move.",
+          heroSubtitle:
+            "I'm Azza Lejri, a business consultant and law firm owner focused on finance, investment, HR recruitment, immigration and corporate relocation.",
+          heroPrimaryCta: "Get in touch",
+          heroSecondaryCta: "Explore expertise",
+          aboutEyebrow: "About Azza",
+          aboutTitle: "Strategic insight. Personal commitment.",
+          aboutBody:
+            "I support individuals and organizations as they navigate business opportunities, investment decisions, talent needs and international transitions. My approach is built on clear communication, thoughtful strategy and practical solutions shaped around each client's objectives.",
+          aboutQuote:
+            "“Helping people and businesses move forward with clarity and confidence.”",
+          expertiseEyebrow: "Areas of focus",
+          expertiseTitle: "Services & expertise",
+          expertiseSubtitle:
+            "Integrated support across business, people and international mobility.",
+          s1Tag: "01 / FINANCE",
+          s1Title: "Finance & Investment",
+          s1Desc:
+            "Business-focused guidance around financial planning, investment opportunities and strategic growth.",
+          s2Tag: "02 / PEOPLE",
+          s2Title: "HR & Recruitment",
+          s2Desc:
+            "Recruitment and talent support to help organizations identify and connect with the right people.",
+          s3Tag: "03 / MOBILITY",
+          s3Title: "Immigration",
+          s3Desc:
+            "Guidance and support for navigating immigration processes and related requirements.",
+          s4Tag: "04 / GLOBAL BUSINESS",
+          s4Title: "Corporate Relocation",
+          s4Desc:
+            "Support for businesses managing international moves, transitions and relocation needs.",
+          s5Tag: "05 / STRATEGY",
+          s5Title: "Business Consulting",
+          s5Desc:
+            "Strategic thinking and practical advice to help businesses assess challenges and plan next steps.",
+          s6Tag: "06 / LEGAL",
+          s6Title: "Legal Services",
+          s6Desc:
+            "Professional legal services through the law firm, tailored to the matter and applicable jurisdiction.",
+          galleryTitle: "Gallery",
+          contactEyebrow: "Let's connect",
+          contactTitle: "Start a conversation.",
+          contactSubtitle:
+            "For business enquiries, collaboration or more information, contact Azza directly on WhatsApp or Instagram, or request a meeting below.",
+          directEmailLabel: "Direct Email",
+          formTitle: "Request a Meeting",
+          reservationTitle: "Reserve your appointment",
+          reservationSubtitle: "Choose one of the available dates.",
+          reservationDateLabel: "Appointment date",
+          reservationChoose: "Choose a date",
+          labelName: "Full Name",
+          labelEmail: "Email",
+          labelFocus: "Area of Focus",
+          labelMessage: "Message",
+          formRoutingNote: "Meeting requests go directly to",
+          btnSubmit: "Request a Meeting",
+          btnSendEmail: "Send to azzalejri@yahoo.fr",
+          btnCopySummary: "Copy Summary",
+          footerRights: "© 2026 ALBT Consulting SL. All rights reserved.",
+          errRequired: "Please complete your name, email, appointment date, and message before submitting.",
+          errEmail: "Please enter a valid email address.",
+          successPrepared:
+            "Your meeting request for azzalejri@yahoo.fr is ready. Click below to open your email client or copy the message.",
+          copiedMsg: "Copied for azzalejri@yahoo.fr"
+        },
+        es: {
+          dir: "ltr",
+          brandTagline: "Consultoría Empresarial · Servicios Jurídicos",
+          navAbout: "Sobre mí",
+          navExpertise: "Especialización",
+          navGallery: "Galería",
+          navContact: "Contacto",
+          chooseLang: "Elegir idioma",
+          heroBadge: "Consultoría Empresarial · Servicios Jurídicos",
+          heroTitle: "Claridad para tu próximo paso.",
+          heroSubtitle:
+            "Soy Azza Lejri, consultora empresarial y titular de despacho jurídico especializada en finanzas, inversión, selección de talento, inmigración y reubicación corporativa.",
+          heroPrimaryCta: "Contactar",
+          heroSecondaryCta: "Explorar servicios",
+          aboutEyebrow: "Sobre Azza",
+          aboutTitle: "Visión estratégica. Compromiso personal.",
+          aboutBody:
+            "Acompaño a personas y organizaciones en oportunidades de negocio, decisiones de inversión, necesidades de talento y transiciones internacionales. Mi enfoque se basa en una comunicación clara, una estrategia reflexiva y soluciones prácticas adaptadas a los objetivos de cada cliente.",
+          aboutQuote:
+            "“Ayudando a personas y empresas a avanzar con claridad y confianza.”",
+          expertiseEyebrow: "Áreas de enfoque",
+          expertiseTitle: "Servicios y especialización",
+          expertiseSubtitle:
+            "Apoyo integral en negocios, talento y movilidad internacional.",
+          s1Tag: "01 / FINANZAS",
+          s1Title: "Finanzas e Inversión",
+          s1Desc:
+            "Asesoramiento empresarial en planificación financiera, oportunidades de inversión y crecimiento estratégico.",
+          s2Tag: "02 / PERSONAS",
+          s2Title: "RR. HH. y Selección",
+          s2Desc:
+            "Apoyo en selección y talento para ayudar a las organizaciones a identificar y conectar con las personas adecuadas.",
+          s3Tag: "03 / MOVILIDAD",
+          s3Title: "Inmigración",
+          s3Desc:
+            "Orientación y acompañamiento para gestionar procesos migratorios y requisitos relacionados.",
+          s4Tag: "04 / NEGOCIO GLOBAL",
+          s4Title: "Reubicación Corporativa",
+          s4Desc:
+            "Soporte para empresas que gestionan traslados internacionales, transiciones y necesidades de reubicación.",
+          s5Tag: "05 / ESTRATEGIA",
+          s5Title: "Consultoría Empresarial",
+          s5Desc:
+            "Pensamiento estratégico y asesoramiento práctico para evaluar retos y planificar los próximos pasos.",
+          s6Tag: "06 / LEGAL",
+          s6Title: "Servicios Jurídicos",
+          s6Desc:
+            "Servicios legales profesionales a través del despacho jurídico, adaptados a cada asunto y jurisdicción aplicable.",
+          galleryTitle: "Galería",
+          contactEyebrow: "Conectemos",
+          contactTitle: "Inicia una conversación.",
+          contactSubtitle:
+            "Para consultas empresariales, colaboraciones o más información, contacta directamente con Azza por WhatsApp o Instagram, o solicita una reunión.",
+          directEmailLabel: "Correo Directo",
+          formTitle: "Solicitar una Reunión",
+          labelName: "Nombre Completo",
+          labelEmail: "Correo Electrónico",
+          labelFocus: "Área de Interés",
+          labelMessage: "Mensaje",
+          formRoutingNote: "Las solicitudes de reunión se envían a",
+          btnSubmit: "Solicitar Reunión",
+          btnSendEmail: "Enviar a azzalejri@yahoo.fr",
+          btnCopySummary: "Copiar Resumen",
+          footerRights: "© 2026 ALBT Consulting SL. Todos los derechos reservados.",
+          errRequired: "Por favor completa tu nombre, correo electrónico y mensaje.",
+          errEmail: "Por favor introduce un correo electrónico válido.",
+          successPrepared:
+            "Tu solicitud de reunión para azzalejri@yahoo.fr está lista. Haz clic abajo para abrir tu correo o copiar el resumen.",
+          copiedMsg: "Copiado para azzalejri@yahoo.fr"
+        },
+        ar: {
+          dir: "rtl",
+          brandTagline: "استشارات الأعمال · الخدمات القانونية",
+          navAbout: "نبذة عني",
+          navExpertise: "مجالات الخبرة",
+          navGallery: "الصور",
+          navContact: "تواصل معنا",
+          chooseLang: "اختر اللغة",
+          heroBadge: "استشارات الأعمال · الخدمات القانونية",
+          heroTitle: "وضوح الرؤية لخطوتك القادمة.",
+          heroSubtitle:
+            "أنا عزة اللجري، مستشارة أعمال ومالكة مكتب محاماة متخصصة في التمويل والاستثمار والموارد البشرية والتوظيف والهجرة والانتقال المؤسسي.",
+          heroPrimaryCta: "تواصل الآن",
+          heroSecondaryCta: "استكشف الخبرات",
+          aboutEyebrow: "نبذة عن عزة",
+          aboutTitle: "رؤية استراتيجية. والتزام شخصي.",
+          aboutBody:
+            "أدعم الأفراد والمؤسسات في استكشاف فرص الأعمال، واتخاذ قرارات الاستثمار، وتلبية احتياجات الكفاءات، وإدارة الانتقالات الدولية. يرتكز نهجي على التواصل الواضح، والاستراتيجية المدروسة، والحلول العملية المصممة وفق أهداف كل عميل.",
+          aboutQuote:
+            "«مساعدة الأفراد والشركات على المضي قدماً بوضوح وثقة.»",
+          expertiseEyebrow: "مجالات التركيز",
+          expertiseTitle: "الخدمات والخبرات",
+          expertiseSubtitle:
+            "دعم متكامل يشمل الأعمال والموارد البشرية والتنقل الدولي.",
+          s1Tag: "01 / التمويل",
+          s1Title: "التمويل والاستثمار",
+          s1Desc:
+            "إرشاد موجه للأعمال حول التخطيط المالي، وفرص الاستثمار، والنمو الاستراتيجي.",
+          s2Tag: "02 / الكفاءات",
+          s2Title: "الموارد البشرية والتوظيف",
+          s2Desc:
+            "دعم التوظيف واستقطاب المواهب لمساعدة المؤسسات على اختيار الكفاءات المناسبة.",
+          s3Tag: "03 / التنقل",
+          s3Title: "الهجرة",
+          s3Desc:
+            "توجيه ومرافقة شاملة لإجراءات الهجرة والمتطلبات القانونية المرتبطة بها.",
+          s4Tag: "04 / الأعمال الدولية",
+          s4Title: "الانتقال المؤسسي",
+          s4Desc:
+            "دعم الشركات في إدارة الانتقالات الدولية وتأسيس العمليات في أسواق جديدة.",
+          s5Tag: "05 / الاستراتيجية",
+          s5Title: "استشارات الأعمال",
+          s5Desc:
+            "تفكير استراتيجي ومشورة عملية لمساعدة الشركات على تقييم التحديات وتخطيط الخطوات المقبلة.",
+          s6Tag: "06 / القانون",
+          s6Title: "الخدمات القانونية",
+          s6Desc:
+            "خدمات قانونية احترافية عبر مكتب المحاماة، مصممة بما يتناسب مع طبيعة الملف والاختصاص القضائي.",
+          galleryTitle: "الصور",
+          contactEyebrow: "لنتواصل",
+          contactTitle: "ابدأ محادثة.",
+          contactSubtitle:
+            "لاستفسارات الأعمال أو التعاون أو لمزيد من المعلومات، تواصل مباشرة مع عزة عبر واتساب أو إنستغرام، أو اطلب موعداً أدناه.",
+          directEmailLabel: "البريد الإلكتروني المباشر",
+          formTitle: "احجز موعدك",
+          reservationTitle: "احجز موعدك",
+          reservationSubtitle: "اختر أحد الموعدين المتاحين.",
+          reservationDateLabel: "تاريخ الموعد",
+          reservationChoose: "اختر موعداً",
+          labelName: "الاسم الكامل",
+          labelEmail: "البريد الإلكتروني",
+          labelFocus: "مجال الاستشارة",
+          labelMessage: "الرسالة",
+          formRoutingNote: "تُوجَّه طلبات الاجتماعات مباشرة إلى",
+          btnSubmit: "طلب اجتماع",
+          btnSendEmail: "إرسال إلى azzalejri@yahoo.fr",
+          btnCopySummary: "نسخ الملخص",
+          footerRights: "© 2026 ALBT Consulting SL. جميع الحقوق محفوظة.",
+          errRequired: "يرجى إدخال الاسم والبريد الإلكتروني وتاريخ الموعد والرسالة قبل الإرسال.",
+          errEmail: "يرجى إدخال بريد إلكتروني صحيح.",
+          successPrepared:
+            "تم تجهيز طلب الاجتماع الموجه إلى azzalejri@yahoo.fr. اضغط أدناه لفتح البريد الإلكتروني أو نسخ الملخص.",
+          copiedMsg: "تم النسخ للإرسال إلى azzalejri@yahoo.fr"
+        }
+      };
+
+      let currentLang = "en";
+
+      /**
+       * Applies the selected language (en, es, ar) across all tagged elements
+       * and switches document direction between LTR and RTL.
+       */
+      function setLanguage(lang) {
+        if (!TRANSLATIONS[lang]) return;
+        currentLang = lang;
+        const dict = TRANSLATIONS[lang];
+
+        document.documentElement.lang = lang;
+        document.documentElement.dir = dict.dir;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          const isMatch = btn.getAttribute("data-lang") === lang;
+          btn.classList.toggle("active", isMatch);
+        });
+      }
+
+      /**
+       * Builds an editorial inline SVG fallback portrait matching the Charcoal,
+       * Warm Gold, and Cream palette when an image file is unavailable.
+       */
+      function buildPortraitFallbackSVG(variant) {
+        const initialsMap = {
+          hero: "ALBT",
+          azza: "AL",
+          senior: "SL"
+        };
+        const initials = initialsMap[variant] || "ALBT";
+
+        return `
+          <svg viewBox="0 0 600 750" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder">
+            <defs>
+              <linearGradient id="bg-${variant}" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1d1c1a" />
+                <stop offset="100%" stop-color="#10100f" />
+              </linearGradient>
+            </defs>
+            <rect width="600" height="750" fill="url(#bg-${variant})" />
+            <rect x="28" y="28" width="544" height="694" fill="none" stroke="#c6a36a" stroke-opacity="0.28" stroke-width="1.2" />
+            <circle cx="300" cy="270" r="82" fill="#181715" stroke="#c6a36a" stroke-opacity="0.55" stroke-width="1.6" />
+            <path d="M168 525 C168 430, 232 382, 300 382 C368 382, 432 430, 432 525" fill="#181715" stroke="#c6a36a" stroke-opacity="0.45" stroke-width="1.6" />
+            <text x="300" y="284" text-anchor="middle" fill="#c6a36a" font-family="Georgia, serif" font-size="38" letter-spacing="4">${initials}</text>
+          </svg>
+        `;
+      }
+
+      /**
+       * Attaches error listeners to portrait images so broken or missing assets
+       * seamlessly render an editorial inline SVG fallback.
+       */
+      function initPortraitFallbacks() {
+        document.querySelectorAll("img[data-fallback-type]").forEach((img) => {
+          const replaceWithFallback = () => {
+            if (img.dataset.fallbackApplied === "true") return;
+            img.dataset.fallbackApplied = "true";
+            const variant = img.getAttribute("data-fallback-type") || "hero";
+            const wrapper = document.createElement("div");
+            wrapper.className = "w-full h-full";
+            wrapper.innerHTML = buildPortraitFallbackSVG(variant);
+            if (img.parentNode) {
+              img.parentNode.replaceChild(wrapper, img);
+            }
+          };
+
+          img.addEventListener("error", replaceWithFallback);
+
+          if (img.complete && img.naturalWidth === 0) {
+            replaceWithFallback();
+          }
+        });
+      }
+
+      /**
+       * Wires up the mobile navigation drawer and language switcher buttons.
+       */
+      function initNavigationAndLang() {
+        const toggleBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        if (toggleBtn && mobileMenu) {
+          toggleBtn.addEventListener("click", () => {
+            const isHidden = mobileMenu.classList.toggle("hidden");
+            toggleBtn.setAttribute("aria-expanded", String(!isHidden));
+          });
+
+          document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+            link.addEventListener("click", () => {
+              mobileMenu.classList.add("hidden");
+              toggleBtn.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const lang = btn.getAttribute("data-lang");
+            if (lang) setLanguage(lang);
+          });
+        });
+      }
+
+      /** Makes only the two offered dates selectable in the visible calendar. */
+      function initAppointmentCalendar() {
+        const calendar = document.getElementById("reservation-calendar");
+        const dateInput = document.getElementById("appointment-date");
+        const selectedLabel = document.getElementById("selected-appointment-date");
+        if (!calendar || !dateInput || !selectedLabel) return;
+        calendar.querySelectorAll("[data-reservation-date]").forEach((button) => {
+          button.addEventListener("click", () => {
+            dateInput.value = button.getAttribute("data-reservation-date") || "";
+            selectedLabel.textContent = dateInput.value;
+            calendar.querySelectorAll("[data-reservation-date]").forEach((day) => {
+              const active = day === button;
+              day.classList.toggle("bg-[#c6a36a]", active);
+              day.classList.toggle("text-[#10100f]", active);
+              day.classList.toggle("bg-transparent", !active);
+              day.classList.toggle("text-[#c6a36a]", !active);
+              day.setAttribute("aria-pressed", String(active));
+            });
+          });
+        });
+      }
+
+      /**
+       * Validates and prepares meeting requests for azzalejri@yahoo.fr.
+       */
+      function initContactForm() {
+        const form = document.getElementById("contact-form");
+        const statusBox = document.getElementById("form-status");
+        const statusText = document.getElementById("form-status-text");
+        const meetingActions = document.getElementById("meeting-actions");
+        const mailtoLink = document.getElementById("mailto-launch-link");
+        const copyBtn = document.getElementById("copy-summary-btn");
+        const copyFeedback = document.getElementById("copy-feedback");
+
+        if (!form || !statusBox || !statusText) return;
+
+        let latestSummary = "";
+
+        function showStatus(message, isSuccess, mailtoHref, summaryText) {
+          statusText.textContent = message;
+          statusBox.classList.remove("hidden");
+
+          if (isSuccess) {
+            statusBox.style.borderColor = "rgba(198, 163, 106, 0.55)";
+            statusBox.style.backgroundColor = "rgba(198, 163, 106, 0.12)";
+            statusBox.style.color = "#f3ead9";
+            if (meetingActions && mailtoLink && mailtoHref) {
+              mailtoLink.setAttribute("href", mailtoHref);
+              meetingActions.classList.remove("hidden");
+            }
+            if (copyFeedback) {
+              copyFeedback.classList.add("hidden");
+              copyFeedback.textContent = "";
+            }
+            latestSummary = summaryText || "";
+          } else {
+            statusBox.style.borderColor = "rgba(248, 113, 113, 0.55)";
+            statusBox.style.backgroundColor = "rgba(127, 29, 29, 0.35)";
+            statusBox.style.color = "#fecaca";
+            if (meetingActions) {
+              meetingActions.classList.add("hidden");
+            }
+            latestSummary = "";
+          }
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", () => {
+            if (!latestSummary) return;
+            try {
+              const helper = document.createElement("textarea");
+              helper.value = latestSummary;
+              helper.setAttribute("readonly", "");
+              helper.style.position = "fixed";
+              helper.style.opacity = "0";
+              document.body.appendChild(helper);
+              helper.select();
+              document.execCommand("copy");
+              document.body.removeChild(helper);
+
+              if (copyFeedback) {
+                copyFeedback.textContent = TRANSLATIONS[currentLang].copiedMsg;
+                copyFeedback.classList.remove("hidden");
+              }
+            } catch (err) {
+              console.error("Copy error:", err);
+            }
+          });
+        }
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const dict = TRANSLATIONS[currentLang];
+
+          const nameVal = (document.getElementById("full-name")?.value || "").trim();
+          const emailVal = (document.getElementById("email-address")?.value || "").trim();
+          const focusSelect = document.getElementById("focus-area");
+          const focusVal = focusSelect
+            ? focusSelect.options[focusSelect.selectedIndex]?.text || focusSelect.value
+            : "";
+          const messageVal = (document.getElementById("message")?.value || "").trim();
+          const appointmentDate = (document.getElementById("appointment-date")?.value || "").trim();
+
+          const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          if (!nameVal || !emailVal || !messageVal || !appointmentDate) {
+            showStatus(dict.errRequired, false);
+            return;
+          }
+
+          if (!emailPattern.test(emailVal)) {
+            showStatus(dict.errEmail, false);
+            return;
+          }
+
+          const subject = `Appointment Reservation — ${appointmentDate} — ${nameVal}`;
+          const summaryText = [
+            `To: ${RECIPIENT_EMAIL}`,
+            `Appointment date: ${appointmentDate}`,
+            `Name: ${nameVal}`,
+            `Email: ${emailVal}`,
+            `Focus: ${focusVal}`,
+            "",
+            messageVal
+          ].join("\n");
+
+          const mailtoHref = `mailto:${encodeURIComponent(RECIPIENT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summaryText)}`;
+
+          showStatus(dict.successPrepared, true, mailtoHref, summaryText);
+          form.reset();
+        });
+      }
+
+      /** Initializes the four-photo gallery slideshow. */
+      function initGallerySlideshow() {
+        const slides = Array.from(document.querySelectorAll(".gallery-slide"));
+        const dots = Array.from(document.querySelectorAll(".gallery-dot"));
+        const prev = document.getElementById("gallery-prev");
+        const next = document.getElementById("gallery-next");
+        if (!slides.length) return;
+        let active = 0;
+        function show(index) {
+          active = (index + slides.length) % slides.length;
+          slides.forEach((slide, i) => slide.classList.toggle("hidden", i !== active));
+          dots.forEach((dot, i) => {
+            dot.classList.toggle("bg-[#c6a36a]", i === active);
+            dot.classList.toggle("bg-[#b9b1a5]/35", i !== active);
+          });
+        }
+        prev?.addEventListener("click", () => show(active - 1));
+        next?.addEventListener("click", () => show(active + 1));
+        dots.forEach((dot, i) => dot.addEventListener("click", () => show(i)));
+      }
+
+      /**
+       * Initializes the Gallery lightbox modal without any role text or captions.
+       */
+      function initGalleryModal() {
+        const modal = document.getElementById("gallery-modal");
+        const modalMedia = document.getElementById("gallery-modal-media");
+        const closeBtn = document.getElementById("gallery-modal-close");
+
+        if (!modal || !modalMedia) return;
+
+        function closeModal() {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+          modalMedia.innerHTML = "";
+        }
+
+        function openModal(triggerBtn) {
+          const src = triggerBtn.getAttribute("data-src") || "";
+          const variant = triggerBtn.getAttribute("data-fallback-type") || "azza";
+
+          modalMedia.innerHTML = "";
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = "ALBT Consulting SL photo";
+          img.className = "portrait-cover";
+          img.addEventListener("error", () => {
+            modalMedia.innerHTML = buildPortraitFallbackSVG(variant);
+          });
+          modalMedia.appendChild(img);
+
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+
+        document.querySelectorAll("[data-gallery-open]").forEach((btn) => {
+          btn.addEventListener("click", () => openModal(btn));
+        });
+
+        if (closeBtn) {
+          closeBtn.addEventListener("click", closeModal);
+        }
+
+        modal.addEventListener("click", (event) => {
+          if (event.target === modal) closeModal();
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && !modal.classList.contains("hidden")) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        try {
+          initPortraitFallbacks();
+          initNavigationAndLang();
+          initAppointmentCalendar();
+          initContactForm();
+          initGallerySlideshow();
+          initGalleryModal();
+          setLanguage("en");
+        } catch (error) {
+          console.error("Initialization error:", error);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
