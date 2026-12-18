@@ -468,6 +468,43 @@
     </section>
 
     <!-- ==================== GALLERY / TSAWER SECTION (PHOTOS TOGETHER, NO ROLES) ==================== -->
+    <section id="gallery" class="py-20 sm:py-28 bg-[#181715] border-b border-[#c6a36a]/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="pb-8 border-b border-[#c6a36a]/20">
+          <h2 data-i18n="galleryTitle" class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] text-[#f3ead9] font-normal">
+            Gallery
+          </h2>
+        </div>
+
+        <div class="mt-6 max-w-3xl mx-auto">
+          <div class="relative overflow-hidden rounded-sm border border-[#c6a36a]/35 bg-[#10100f] shadow-2xl">
+            <div id="gallery-slides" class="relative aspect-[4/5] sm:aspect-[5/4]">
+              <button type="button" data-gallery-open data-src="gallery-bw-1.jpg" aria-label="View gallery photo 1" class="gallery-slide absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-1.jpg" alt="ALBT Consulting SL gallery photo 1" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-2.webp" aria-label="View gallery photo 2" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-2.webp" alt="ALBT Consulting SL gallery photo 2" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-3.jpg" aria-label="View gallery photo 3" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-3.jpg" alt="ALBT Consulting SL gallery photo 3" class="w-full h-full object-contain" />
+              </button>
+              <button type="button" data-gallery-open data-src="gallery-bw-4.jpg" aria-label="View gallery photo 4" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
+                <img src="gallery-bw-4.jpg" alt="ALBT Consulting SL gallery photo 4" class="w-full h-full object-contain" />
+              </button>
+            </div>
+            <button type="button" id="gallery-prev" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10094;</button>
+            <button type="button" id="gallery-next" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10095;</button>
+          </div>
+          <div class="mt-5 flex items-center justify-center gap-3" aria-label="Choose gallery photo">
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#c6a36a]" aria-label="Go to photo 1"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 2"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 3"></button>
+            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== CONTACT & REQUEST MEETING SECTION ==================== -->
     <section id="contact" class="py-20 sm:py-28 bg-[#10100f]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
@@ -595,7 +632,7 @@
                 </select>
               </div>
 
-              <!-- Visible January 2027 appointment calendar -->
+              <!-- Appointment calendar: 28 December 2026 and 4 January 2027 -->
               <section id="reservation-calendar" aria-label="Appointment reservation calendar" class="p-5 sm:p-6 rounded-sm border border-[#c6a36a]/60 bg-[#10100f] shadow-lg space-y-4">
                 <div class="flex items-start justify-between gap-3">
                   <div>
@@ -604,135 +641,26 @@
                   </div>
                   <span class="text-[#c6a36a] text-2xl" aria-hidden="true">▦</span>
                 </div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div class="rounded-sm border border-[#c6a36a]/25 bg-[#181715] p-4">
-  <div class="text-center font-editorial text-lg text-[#c6a36a] mb-3">December 2026</div>
-  <div class="grid grid-cols-7 gap-1 text-center text-[10px] sm:text-xs tracking-wider uppercase text-[#b9b1a5] mb-2">
-    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
-  </div>
-  <div class="grid grid-cols-7 gap-1 text-center">
-    <span class="p-2"></span>
-    <span class="p-2 text-[#b9b1a5]/60">1</span>
-    <span class="p-2 text-[#b9b1a5]/60">2</span>
-    <span class="p-2 text-[#b9b1a5]/60">3</span>
-    <span class="p-2 text-[#b9b1a5]/60">4</span>
-    <span class="p-2 text-[#b9b1a5]/60">5</span>
-    <span class="p-2 text-[#b9b1a5]/60">6</span>
-    <span class="p-2 text-[#b9b1a5]/60">7</span>
-    <span class="p-2 text-[#b9b1a5]/60">8</span>
-    <span class="p-2 text-[#b9b1a5]/60">9</span>
-    <span class="p-2 text-[#b9b1a5]/60">10</span>
-    <span class="p-2 text-[#b9b1a5]/60">11</span>
-    <span class="p-2 text-[#b9b1a5]/60">12</span>
-    <span class="p-2 text-[#b9b1a5]/60">13</span>
-    <span class="p-2 text-[#b9b1a5]/60">14</span>
-    <span class="p-2 text-[#b9b1a5]/60">15</span>
-    <span class="p-2 text-[#b9b1a5]/60">16</span>
-    <span class="p-2 text-[#b9b1a5]/60">17</span>
-    <span class="p-2 text-[#b9b1a5]/60">18</span>
-    <span class="p-2 text-[#b9b1a5]/60">19</span>
-    <span class="p-2 text-[#b9b1a5]/60">20</span>
-    <span class="p-2 text-[#b9b1a5]/60">21</span>
-    <span class="p-2 text-[#b9b1a5]/60">22</span>
-    <span class="p-2 text-[#b9b1a5]/60">23</span>
-    <span class="p-2 text-[#b9b1a5]/60">24</span>
-    <span class="p-2 text-[#b9b1a5]/60">25</span>
-    <span class="p-2 text-[#b9b1a5]/60">26</span>
-    <span class="p-2 text-[#b9b1a5]/60">27</span>
-    <button type="button" data-reservation-date="28 December 2026" aria-label="Select 28 December 2026" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">28</button>
-    <span class="p-2 text-[#b9b1a5]/60">29</span>
-    <span class="p-2 text-[#b9b1a5]/60">30</span>
-    <span class="p-2 text-[#b9b1a5]/60">31</span>
-    <span class="p-2"></span>
-    <span class="p-2"></span>
-    <span class="p-2"></span>
-  </div>
-</div>
-<div class="rounded-sm border border-[#c6a36a]/25 bg-[#181715] p-4">
-  <div class="text-center font-editorial text-lg text-[#c6a36a] mb-3">January 2027</div>
-  <div class="grid grid-cols-7 gap-1 text-center text-[10px] sm:text-xs tracking-wider uppercase text-[#b9b1a5] mb-2">
-    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
-  </div>
-  <div class="grid grid-cols-7 gap-1 text-center">
-    <span class="p-2"></span>
-    <span class="p-2"></span>
-    <span class="p-2"></span>
-    <span class="p-2"></span>
-    <span class="p-2 text-[#b9b1a5]/60">1</span>
-    <span class="p-2 text-[#b9b1a5]/60">2</span>
-    <span class="p-2 text-[#b9b1a5]/60">3</span>
-    <button type="button" data-reservation-date="4 January 2027" aria-label="Select 4 January 2027" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">4</button>
-    <span class="p-2 text-[#b9b1a5]/60">5</span>
-    <span class="p-2 text-[#b9b1a5]/60">6</span>
-    <span class="p-2 text-[#b9b1a5]/60">7</span>
-    <span class="p-2 text-[#b9b1a5]/60">8</span>
-    <span class="p-2 text-[#b9b1a5]/60">9</span>
-    <span class="p-2 text-[#b9b1a5]/60">10</span>
-    <span class="p-2 text-[#b9b1a5]/60">11</span>
-    <span class="p-2 text-[#b9b1a5]/60">12</span>
-    <span class="p-2 text-[#b9b1a5]/60">13</span>
-    <span class="p-2 text-[#b9b1a5]/60">14</span>
-    <span class="p-2 text-[#b9b1a5]/60">15</span>
-    <span class="p-2 text-[#b9b1a5]/60">16</span>
-    <span class="p-2 text-[#b9b1a5]/60">17</span>
-    <span class="p-2 text-[#b9b1a5]/60">18</span>
-    <span class="p-2 text-[#b9b1a5]/60">19</span>
-    <span class="p-2 text-[#b9b1a5]/60">20</span>
-    <span class="p-2 text-[#b9b1a5]/60">21</span>
-    <span class="p-2 text-[#b9b1a5]/60">22</span>
-    <span class="p-2 text-[#b9b1a5]/60">23</span>
-    <span class="p-2 text-[#b9b1a5]/60">24</span>
-    <span class="p-2 text-[#b9b1a5]/60">25</span>
-    <span class="p-2 text-[#b9b1a5]/60">26</span>
-    <span class="p-2 text-[#b9b1a5]/60">27</span>
-    <span class="p-2 text-[#b9b1a5]/60">28</span>
-    <span class="p-2 text-[#b9b1a5]/60">29</span>
-    <span class="p-2 text-[#b9b1a5]/60">30</span>
-    <span class="p-2 text-[#b9b1a5]/60">31</span>
-  </div>
-</div>
+                <div class="rounded-sm border border-[#c6a36a]/25 bg-[#181715] p-4">
+                  <div class="text-center font-editorial text-xl text-[#c6a36a] mb-4">December 2026 – January 2027</div>
+                  <div class="grid grid-cols-7 gap-1 text-center text-[10px] sm:text-xs tracking-wider uppercase text-[#b9b1a5] mb-2">
+                    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                  </div>
+                  <div class="grid grid-cols-7 gap-1 text-center">
+                    <span class="p-2"></span>
+                    <span class="p-2 text-[#b9b1a5]/60">1</span><span class="p-2 text-[#b9b1a5]/60">2</span><span class="p-2 text-[#b9b1a5]/60">3</span><span class="p-2 text-[#b9b1a5]/60">4</span><span class="p-2 text-[#b9b1a5]/60">5</span><span class="p-2 text-[#b9b1a5]/60">6</span>
+                    <span class="p-2 text-[#b9b1a5]/60">7</span><span class="p-2 text-[#b9b1a5]/60">8</span><span class="p-2 text-[#b9b1a5]/60">9</span><span class="p-2 text-[#b9b1a5]/60">10</span><span class="p-2 text-[#b9b1a5]/60">11</span><span class="p-2 text-[#b9b1a5]/60">12</span><span class="p-2 text-[#b9b1a5]/60">13</span>
+                    <span class="p-2 text-[#b9b1a5]/60">14</span><span class="p-2 text-[#b9b1a5]/60">15</span><span class="p-2 text-[#b9b1a5]/60">16</span><span class="p-2 text-[#b9b1a5]/60">17</span><span class="p-2 text-[#b9b1a5]/60">18</span><span class="p-2 text-[#b9b1a5]/60">19</span><span class="p-2 text-[#b9b1a5]/60">20</span>
+                    <span class="p-2 text-[#b9b1a5]/60">21</span><span class="p-2 text-[#b9b1a5]/60">22</span><span class="p-2 text-[#b9b1a5]/60">23</span><span class="p-2 text-[#b9b1a5]/60">24</span><span class="p-2 text-[#b9b1a5]/60">25</span><span class="p-2 text-[#b9b1a5]/60">26</span><span class="p-2 text-[#b9b1a5]/60">27</span>
+                    <button type="button" data-reservation-date="28 December 2026" aria-label="Select 28 December 2026" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">28</button>
+                    <span class="p-2 text-[#b9b1a5]/60">29</span><span class="p-2 text-[#b9b1a5]/60">30</span><span class="p-2 text-[#b9b1a5]/60">31</span><span class="p-2 text-[#b9b1a5]/60">1</span><span class="p-2 text-[#b9b1a5]/60">2</span><span class="p-2 text-[#b9b1a5]/60">3</span>
+                    <button type="button" data-reservation-date="4 January 2027" aria-label="Select 4 January 2027" class="reservation-day rounded-sm border border-[#c6a36a] bg-[#c6a36a] text-[#10100f] font-semibold p-2 hover:bg-[#d6b57e] transition-colors">4</button>
+                  </div>
                 </div>
                 <input type="hidden" id="appointment-date" name="appointmentDate" required value="">
                 <p class="text-sm text-[#b9b1a5]" aria-live="polite"><span data-i18n="reservationDateLabel">Appointment date</span>: <strong id="selected-appointment-date" class="text-[#c6a36a]">Please select 28 December or 4 January</strong></p>
-                <p class="text-xs text-[#b9b1a5]/80">Only 28 December 2026 and 4 January 2027 are available.</p>
+                <p class="text-xs text-[#b9b1a5]/80">Only the highlighted dates are available.</p>
               </section>
-
-    <section id="gallery" class="py-20 sm:py-28 bg-[#181715] border-b border-[#c6a36a]/15">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
-        <div class="pb-8 border-b border-[#c6a36a]/20">
-          <h2 data-i18n="galleryTitle" class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] text-[#f3ead9] font-normal">
-            Gallery
-          </h2>
-        </div>
-
-        <div class="mt-6 max-w-3xl mx-auto">
-          <div class="relative overflow-hidden rounded-sm border border-[#c6a36a]/35 bg-[#10100f] shadow-2xl">
-            <div id="gallery-slides" class="relative aspect-[4/5] sm:aspect-[5/4]">
-              <button type="button" data-gallery-open data-src="gallery-bw-1.jpg" aria-label="View gallery photo 1" class="gallery-slide absolute inset-0 w-full h-full p-0 cursor-zoom-in">
-                <img src="gallery-bw-1.jpg" alt="ALBT Consulting SL gallery photo 1" class="w-full h-full object-contain" />
-              </button>
-              <button type="button" data-gallery-open data-src="gallery-bw-2.webp" aria-label="View gallery photo 2" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
-                <img src="gallery-bw-2.webp" alt="ALBT Consulting SL gallery photo 2" class="w-full h-full object-contain" />
-              </button>
-              <button type="button" data-gallery-open data-src="gallery-bw-3.jpg" aria-label="View gallery photo 3" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
-                <img src="gallery-bw-3.jpg" alt="ALBT Consulting SL gallery photo 3" class="w-full h-full object-contain" />
-              </button>
-              <button type="button" data-gallery-open data-src="gallery-bw-4.jpg" aria-label="View gallery photo 4" class="gallery-slide hidden absolute inset-0 w-full h-full p-0 cursor-zoom-in">
-                <img src="gallery-bw-4.jpg" alt="ALBT Consulting SL gallery photo 4" class="w-full h-full object-contain" />
-              </button>
-            </div>
-            <button type="button" id="gallery-prev" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10094;</button>
-            <button type="button" id="gallery-next" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 h-11 w-11 rounded-full border border-[#c6a36a]/60 bg-[#10100f]/80 text-[#f3ead9] hover:bg-[#c6a36a] hover:text-[#10100f] transition-colors">&#10095;</button>
-          </div>
-          <div class="mt-5 flex items-center justify-center gap-3" aria-label="Choose gallery photo">
-            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#c6a36a]" aria-label="Go to photo 1"></button>
-            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 2"></button>
-            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 3"></button>
-            <button type="button" class="gallery-dot h-2.5 w-2.5 rounded-full bg-[#b9b1a5]/35" aria-label="Go to photo 4"></button>
-          </div>
-        </div>
-      </div>
-    </section>
 
               <div>
                 <label for="message" class="block text-xs tracking-[0.14em] uppercase text-[#b9b1a5] mb-2">
